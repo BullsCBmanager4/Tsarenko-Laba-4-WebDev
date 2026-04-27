@@ -1,0 +1,34 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+    <meta charset="UTF-8">
+    <title>Лабораторна робота №4</title>
+    <style>
+
+        .color-red { color: red; font-weight: bold; }
+        
+
+        .rot-90 { transform: rotate(90deg); transition: 0.5s; }
+        .rot-180 { transform: rotate(180deg); transition: 0.5s; }
+        .rot-270 { transform: rotate(270deg); transition: 0.5s; }
+        .rot-360 { transform: rotate(360deg); transition: 0.5s; }
+        
+        img { width: 200px; margin: 20px; }
+    </style>
+</head>
+<body>
+    <h1>Лабораторна робота №4</h1>
+    
+    <p id="text-element">Цей текст змінить колір за допомогою JavaScript.</p>
+    
+    <div>
+        <img id="kolobok" src="kolobok.jpg" alt="Колобок">
+        <br>
+        <button onclick="rotate()">Обертати колобка</button>
+    </div>
+
+    <script src="js/counting.js"></script>
+    <script src="js/style.js"></script>
+    <script src="js/rotate.js"></script>
+</body>
+</html>
